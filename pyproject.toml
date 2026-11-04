@@ -1,0 +1,15 @@
+[project]
+name = "basic-data-structures"
+version = "1.0.0"
+description = "Базовые структуры данных на Python с наглядным интерфейсом на tkinter"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Фёдор Вертоградский" }]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP"]
